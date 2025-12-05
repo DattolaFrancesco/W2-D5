@@ -1,0 +1,142 @@
+/* Your styles here */
+body {
+  margin: 0;
+  box-sizing: border-box;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e9edee;
+}
+header {
+  background-color: #22303f;
+  height: 8%;
+}
+header img {
+  margin-left: 2%;
+  margin-top: 0.5%;
+}
+#searchBar {
+  background-color: #364759;
+}
+#searchBar a {
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  margin: 0;
+  padding: 1%;
+}
+#searchBar a:first-child {
+  padding-left: 2%;
+}
+#marginPage {
+  width: 96%;
+  margin-inline: auto;
+}
+#orangeBanner {
+  background-color: #ff7d20;
+  color: white;
+  text-align: center;
+  margin-block: 2%;
+}
+#orangeBanner p {
+  padding-block: 0.5%;
+}
+#holidayGiftBanner {
+  background-image: url(../images/bg-image.png);
+  background-size: contain;
+  text-align: center;
+  color: white;
+}
+#holidayGiftBanner h3 {
+  font-size: 2em;
+  padding-top: 4%;
+}
+#holidayGiftBanner p {
+  font-size: 1.3em;
+  font-weight: 550;
+  padding-bottom: 2.5%;
+  padding-top: 1.5%;
+}
+#sidePhotos {
+  background-color: white;
+  margin-block: 2%;
+}
+#sidePhotos p,
+a {
+  display: inline-block;
+  margin-left: 2.5%;
+  margin-top: 1%;
+}
+#sidePhotos p {
+  font-size: 1.2em;
+  font-weight: 550;
+}
+#sidePhotos a {
+  color: #268993;
+  font-weight: 600;
+  text-decoration: none;
+}
+#alignImg {
+  text-align: center;
+}
+#sidePhotos img {
+  display: inline-block;
+  width: 22%;
+  margin-inline: auto;
+  height: 350px;
+  border-radius: 10%;
+  object-fit: cover;
+  margin: 1%;
+  box-shadow: 6px 5px 15px gray;
+}
+#vrPhoto p,
+a {
+  display: inline-block;
+  margin-top: 0.2%;
+  margin-bottom: 2%;
+}
+#vrPhoto {
+  text-align: center;
+}
+#vrPhoto p {
+  font-size: 1.2em;
+  font-weight: 550;
+}
+#vrPhoto a {
+  color: #268993;
+  font-weight: 600;
+  text-decoration: none;
+}
+#headphonesPhoto {
+  text-align: center;
+}
+#headphonesPhoto p,
+a {
+  display: inline-block;
+  margin-top: 0.2%;
+  margin-bottom: 2%;
+}
+#headphonesPhoto p {
+  font-size: 1.2em;
+  font-weight: 550;
+}
+#headphonesPhoto a {
+  color: #268993;
+  font-weight: 600;
+  text-decoration: none;
+}
+#backToUp {
+  background-color: #364759;
+  text-align: center;
+  margin-top: 1%;
+}
+#backToUp a {
+  color: white;
+  margin: 0;
+  padding: 1.5%;
+  font-weight: 550;
+}
+footer {
+  text-align: center;
+  background-color: #22303f;
+  padding-block: 3%;
+}
